@@ -3,7 +3,7 @@
 **项目编号** `005`  
 **技术栈** Spring Boot / Vue / MySQL
 
-需要源码、SQL 或配套资料，请通过[领取说明](https://github.com/shiyecoder/project-showcase/blob/main/GET-PROJECT.md)里的微信或抖音联系，发送「领取项目 005，供应商准入与绩效评价管理系统」。具体材料以回复为准。
+**项目源码收费出售。** 需要源码、SQL 或配套资料，请通过[购买说明](https://github.com/shiyecoder/project-showcase/blob/main/GET-PROJECT.md)里的微信或抖音联系，发送「购买项目 005，供应商准入与绩效评价管理系统」。具体价格、材料清单与交付方式以双方确认为准。
 
 ## 项目简介
 
